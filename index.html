@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hora y ubicación</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="contenedor">
+
+        <header>
+            <h1>Tiempo y ubicación</h1>
+            <p>Información en tiempo real</p>
+        </header>
+
+        <section class="reloj">
+            <div id="hora">00:00:00</div>
+            <p id="fecha"></p>
+        </section>
+
+        <section class="ubicacion">
+            <h2>Mi ubicación</h2>
+
+            <p id="estado">Ubicación pendiente de autorización</p>
+
+            <p id="latitud">Latitud: --</p>
+            <p id="longitud">Longitud: --</p>
+            <p id="zona-horaria"></p>
+
+            <button id="obtener-ubicacion">
+                Obtener ubicación
+            </button>
+
+            <a id="mapa" target="_blank"
+                rel="noopener noreferrer" hidden>
+                Ver ubicación en Google Maps
+            </a>
+        </section>
+
+        <footer>
+            <p>Reloj en tiempo real | Geolocalización</p>
+        </footer>
+
+    </main>
+
+</body>
+
+</html>
